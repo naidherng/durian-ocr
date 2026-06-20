@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Typhoon OCR - สกัดข้อความจากรูปภาพ",
+  title: "Durian OCR - สกัดข้อความจากรูปภาพ",
   description: "แอปสกัดข้อความจากรูปภาพและ PDF ด้วย Typhoon OCR",
 };
 
@@ -27,9 +27,7 @@ export default function RootLayout({
       lang="th"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-sans">
-        {children}
-      </body>
+      <body className="min-h-full flex flex-col font-sans">{children}</body>
     </html>
   );
 }
