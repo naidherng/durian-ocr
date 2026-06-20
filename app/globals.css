@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-durian-50: #fefdf3;
+  --color-durian-100: #fdf8d8;
+  --color-durian-200: #f9eeab;
+  --color-durian-300: #f3de6e;
+  --color-durian-400: #e8c830;
+  --color-durian-500: #c9a820;
+  --color-durian-600: #5a7a3a;
+  --color-durian-700: #4a6a2e;
+  --color-durian-800: #3a5a22;
+  --color-durian-900: #2a4a16;
+  --color-durian-950: #1a3a0a;
+
+  --font-sans: var(--font-geist-sans), "Noto Sans Thai", system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+body {
+  background: linear-gradient(135deg, var(--color-durian-50) 0%, var(--color-durian-100) 100%);
+  color: var(--color-durian-950);
+  min-height: 100vh;
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 3s linear infinite;
+}
